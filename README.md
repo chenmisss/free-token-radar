@@ -5,32 +5,24 @@
 
 **在线版（手机友好，随雷达即时更新）：https://tokens.sjms.ai**
 
-更新时间：`2026-11-23T09:30:14+08:00`　·　在册可领 **22** 条
+更新时间：`2026-11-30T09:30:13+08:00`　·　在册可领 **14** 条
 
 | 平台 | 地区 | 额度 | 有效期 | 核验 | 领取 |
 | --- | --- | --- | --- | --- | --- |
 | 阿里云百炼 | 国内 | 100 万 Token | 自开通百炼/模型发布/申请通过之日起 90 天内（以较晚者为准） | 原文已核 | [官方页](https://bailian.console.aliyun.com/) |
 | 智谱 BigModel | 国内 | 免费 | — | 原文已核 | [官方页](https://open.bigmodel.cn/) |
-| OpenRouter | 海外 | 14 个模型 prompt/completion 均为 $0 | — | 原文已核 | [官方页](https://openrouter.ai/keys) |
+| Together AI | 海外 | Free | — | 原文已核 | [官方页](https://api.together.ai/) |
+| OpenRouter | 海外 | 13 个模型 prompt/completion 均为 $0 | — | 原文已核 | [官方页](https://openrouter.ai/keys) |
 | 讯飞星火 | 国内 | 未写明具体额度 | — | 原文已核 | [官方页](https://console.xfyun.cn/) |
-| 腾讯混元 | 国内 | 共100万 tokens | 1年，自开通服务之日起1年内未使用完则过期作废 | 原文已核 | [官方页](https://console.cloud.tencent.com/hunyuan) |
+| 腾讯混元 | 国内 | 共100万 tokens，共享消耗 | 1年，自开通服务之日起1年内未使用完则过期作废 | 原文已核 | [官方页](https://console.cloud.tencent.com/hunyuan) |
 | Groq | 海外 | 按模型分档：RPM 3–30、RPD 100–14.4K、TPM 1.2K–15K、TPD 3.6K–500K；语音模型 ASH 7.2K、ASD 28.8K | — | 原文已核 | [官方页](https://console.groq.com/keys) |
 | Cloudflare Workers AI | 海外 | 10,000 Neurons per day | — | 原文已核 | [官方页](https://dash.cloudflare.com/) |
 | Cerebras | 海外 | $5 | 30 天 | 待核·看原页 | [官方页](https://cloud.cerebras.ai/) |
+| Cerebras | 海外 | RPM 5 / Uncached TPM 30K / Total TPM 90K / TPH 1M / TPD 1M | — | 原文已核 | [官方页](https://cloud.cerebras.ai/) |
+| Cerebras | 海外 | RPM 1 / Uncached TPM 300 / Total TPM 150K / TPH 750K / TPD 2 | — | 原文已核 | [官方页](https://cloud.cerebras.ai/) |
 | NVIDIA NIM | 海外 | 免费 | — | 原文已核 | [官方页](https://build.nvidia.com/) |
 | Kimi 开放平台 | 国内 | 免费（不产生费用） | — | 原文已核 | [官方页](https://platform.moonshot.cn/console) |
-| Together AI | 海外 | Free | — | 原文已核 | [官方页](https://api.together.ai/) |
-| 百度千帆 | 国内 | 1,760积分 | — | 原文已核 | [官方页](https://console.bce.baidu.com/qianfan/) |
-| 百度千帆 | 国内 | 4,500积分 | — | 原文已核 | [官方页](https://console.bce.baidu.com/qianfan/) |
-| 百度千帆 | 国内 | 19,800积分 | — | 原文已核 | [官方页](https://console.bce.baidu.com/qianfan/) |
-| 百度千帆 | 国内 | ￥4.9/月（1,400积分/月） | — | 原文已核 | [官方页](https://console.bce.baidu.com/qianfan/) |
-| 百度千帆 | 国内 | ￥19.9/月（11,500积分/月） | 首月 | 原文已核 | [官方页](https://console.bce.baidu.com/qianfan/) |
-| 百度千帆 | 国内 | ¥99.9/月（45,000+首月赠4,500积分） | 首月 | 原文已核 | [官方页](https://console.bce.baidu.com/qianfan/) |
-| 百度千帆 | 国内 | ¥299.9/月（165,000+首月赠19,800积分） | 首月 | 原文已核 | [官方页](https://console.bce.baidu.com/qianfan/) |
-| 百度千帆 | 国内 | 按训练 Tokens 计费，限时5折 | — | 原文已核 | [官方页](https://console.bce.baidu.com/qianfan/) |
-| 百度千帆 | 国内 | 精调实例112元/小时（5折后）；批量推理限时4折 | — | 原文已核 | [官方页](https://console.bce.baidu.com/qianfan/) |
 | Mistral | 海外 | 免费 | — | 原文已核 | [官方页](https://console.mistral.ai/) |
-| Mistral | 海外 | 免费使用 Pro 计划 | 最长 12 个月 | 原文已核 | [官方页](https://console.mistral.ai/) |
 
 ## 待人工复核
 
